@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eljay S. Lamoste | Tech Virtual Assistant</title>
+<meta name="description" content="Tech Virtual Assistant specializing in web support, technical assistance, and digital workflows. Explore Eljay's projects, skills, and technical services.">
+<meta name="theme-color" content="#0b0e14">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Eljay S. Lamoste | Tech Virtual Assistant">
+<meta property="og:description" content="Tech Virtual Assistant specializing in web support, technical assistance, and digital workflows.">
+<meta property="og:image" content="Eljay.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-base"></div>
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+<div class="orb orb-3"></div>
+<div class="bg-grid"></div>
+<div class="bg-noise"></div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header>
+  <nav aria-label="Primary">
+    <a href="#home" class="logo">Eljay<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#how-i-work">How I Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button type="button" class="nav-cta" id="openProjectModalNav">Let's Work Together</button>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-copy">
+    <div class="hi">Hi, I'm Eljay</div>
+    <h1>Tech Virtual<br>Assistant</h1>
+    <p class="role-row">Web Support <span aria-hidden="true">•</span> Technical Support <span aria-hidden="true">•</span> Automation</p>
+    <p class="hero-statement">Helping businesses with reliable technical support, web tasks, and digital workflows &mdash; backed by a hands-on IT background and a habit of figuring things out.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn btn-outline">View My Work</a>
+      <button type="button" class="btn btn-solid" id="openProjectModalHero">Let's Work Together</button>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="blob"></div>
+    <div class="portrait-frame">
+      <img src="Eljay.jpg" alt="Eljay Lamoste on a boat, portrait photo" width="300" height="360">
+    </div>
+    <div class="spark" style="top:8%;right:6%;" aria-hidden="true">✦</div>
+    <div class="spark" style="bottom:10%;left:2%;font-size:1rem;" aria-hidden="true">✦</div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="eyebrow">About Me</div>
+  <div class="about-grid">
+    <div class="about-photo">
+      <img src="Eljay.png" alt="Eljay Lamoste, professional headshot" width="600" height="600" loading="lazy">
+    </div>
+    <div class="about-copy">
+      <p>I'm <strong>Eljay S. Lamoste</strong>, a BSIT student building toward a career as a <strong>Tech Virtual Assistant</strong> &mdash; someone businesses can hand technical and digital tasks to and trust it gets done properly.</p>
+      <p>My IT background gave me a working foundation in <strong>HTML, CSS, and JavaScript</strong>, plus a technical mindset for troubleshooting and figuring out how systems fit together. I use AI tools like ChatGPT and Claude to move faster on research, debugging, and development &mdash; but I still read, test, and understand every piece of code or workflow before I call it done.</p>
+      <p>I'm early in this career path, and I'm upfront about that. What I bring instead is consistency: I learn new tools quickly, I follow through, and I communicate clearly while I work.</p>
+      <p class="highlight">"Let's connect and see how I can help."</p>
+      <div class="contact-row">
+        <button type="button" class="chip chip-btn" id="openMessageModal"><span class="dot" aria-hidden="true"></span>Send a Message</button>
+        <a class="chip" href="https://mail.google.com/mail/?view=cm&fs=1&to=eljay.lamosteva@gmail.com" target="_blank" rel="noopener">eljay.lamosteva@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MESSAGE MODAL -->
+<div class="modal-overlay" id="messageModal" role="dialog" aria-modal="true" aria-labelledby="messageModalTitle">
+  <div class="modal-box">
+    <button type="button" class="modal-close" id="closeMessageModal" aria-label="Close">&times;</button>
+    <div class="eyebrow">Get In Touch</div>
+    <h3 class="modal-title" id="messageModalTitle">Send me a message</h3>
+    <p class="modal-sub">Fill this in and it'll open a ready-to-send email addressed to me &mdash; just hit send from your inbox.</p>
+    <form id="messageForm">
+      <label class="field">
+        <span>Your name</span>
+        <input type="text" name="name" placeholder="Juan Dela Cruz" required>
+      </label>
+      <label class="field">
+        <span>Your email</span>
+        <input type="email" name="email" placeholder="juan@email.com" required>
+      </label>
+      <label class="field">
+        <span>Message</span>
+        <textarea name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+      </label>
+      <button type="submit" class="btn btn-green btn-big" style="width:100%;justify-content:center;">Open Email &amp; Send</button>
+      <p class="modal-fallback">This opens Gmail in a new tab. Using another provider? <a id="mailtoFallback" href="#">use your default mail app instead</a>.</p>
+    </form>
+  </div>
+</div>
+
+<!-- WHAT I CAN HELP WITH -->
+<section id="services">
+  <div class="eyebrow">Services</div>
+  <h2 class="section-title">What I Can Help With</h2>
+  <p class="section-sub">Practical support for the technical and digital tasks that pile up when you're running a business.</p>
+  <div class="service-grid">
+    <div class="service-card">
+      <span class="tag">Web Support</span>
+      <h3>Website &amp; Web Tasks</h3>
+      <ul>
+        <li>Basic website updates</li>
+        <li>HTML / CSS / JavaScript support</li>
+        <li>Content updates</li>
+        <li>Basic troubleshooting</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <span class="tag">Technical Support</span>
+      <h3>Technical Assistance</h3>
+      <ul>
+        <li>Basic troubleshooting</li>
+        <li>Technical research</li>
+        <li>Digital organization</li>
+        <li>File &amp; information management</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <span class="tag">Automation Support</span>
+      <h3>Workflow Automation</h3>
+      <ul>
+        <li>Workflow organization</li>
+        <li>Repetitive task automation</li>
+        <li>App integrations</li>
+        <li>Basic Zapier workflows <span class="badge-learning">Currently Learning</span></li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <span class="tag">Digital Support</span>
+      <h3>Digital &amp; App Support</h3>
+      <ul>
+        <li>Google Workspace</li>
+        <li>Microsoft 365</li>
+        <li>Notion &amp; Trello</li>
+        <li>Slack &amp; Calendly</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS & TOOLS -->
+<section id="skills">
+  <div class="eyebrow">Skills &amp; Tools</div>
+  <h2 class="section-title">Where I'm strong, and where I'm growing</h2>
+  <div class="skills-groups">
+    <div class="skill-group">
+      <h3>VA / Productivity Tools</h3>
+      <div class="pill-row">
+        <span class="pill-tag">Google Workspace</span>
+        <span class="pill-tag">Microsoft 365</span>
+        <span class="pill-tag">Slack</span>
+        <span class="pill-tag">Zoom</span>
+        <span class="pill-tag">Calendly</span>
+        <span class="pill-tag">Notion</span>
+        <span class="pill-tag">Trello</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3>Web Technologies</h3>
+      <div class="pill-row">
+        <span class="pill-tag">HTML</span>
+        <span class="pill-tag">CSS</span>
+        <span class="pill-tag">JavaScript</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3>Technical Tools</h3>
+      <div class="pill-row">
+        <span class="pill-tag">Git</span>
+        <span class="pill-tag">GitHub</span>
+        <span class="pill-tag">Basic Troubleshooting</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3>AI Tools</h3>
+      <div class="pill-row">
+        <span class="pill-tag">ChatGPT</span>
+        <span class="pill-tag">Claude</span>
+      </div>
+    </div>
+    <div class="skill-group skill-group-learning">
+      <h3>Currently Learning</h3>
+      <div class="pill-row">
+        <span class="pill-tag pill-learning">Zapier</span>
+        <span class="pill-tag pill-learning">WordPress</span>
+        <span class="pill-tag pill-learning">APIs</span>
+        <span class="pill-tag pill-learning">Webhooks</span>
+        <span class="pill-tag pill-learning">Automation</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- AI-ASSISTED WORKFLOW -->
+  <div class="ai-note">
+    <span class="tag">AI-Assisted Workflow</span>
+    <p>I use AI tools such as ChatGPT and Claude to support research, development, debugging, and productivity &mdash; while still reviewing, testing, and customizing everything I build.</p>
+  </div>
+</section>
+
+<!-- FEATURED PROJECTS -->
+<section id="projects">
+  <div class="eyebrow">Featured Projects</div>
+  <h2 class="section-title">Real work, real learning</h2>
+  <p class="section-sub">Personal and academic projects &mdash; no client work yet, and I won't pretend otherwise.</p>
+
+  <div class="projects-grid">
+
+    <article class="project-card">
+      <div class="project-media">
+        <img src="achievement.jpg" alt="Team photo on stage after winning the Java Console Programming championship, 2025" loading="lazy">
+      </div>
+      <div class="project-body">
+        <div class="project-head">
+          <span class="tag">Academic Project</span>
+          <span class="badge-year">2025</span>
+        </div>
+        <h3>Saksi ni Java</h3>
+        <p class="project-desc">A Java console application built for a school programming competition, where our team placed Champion in the Programming (Java Console) category.</p>
+        <div class="tech-row">
+          <span class="tech-tag">Java</span>
+        </div>
+        <details class="case-study">
+          <summary>Case study</summary>
+          <dl>
+            <dt>Problem</dt>
+            <dd>Design and build a working console-based program under competition constraints and time pressure.</dd>
+            <dt>Solution</dt>
+            <dd>A functioning Java console application built with the team, covering the program logic required by the competition brief.</dd>
+            <dt>My Role</dt>
+            <dd>Team developer &mdash; contributed to building and testing the program.</dd>
+            <dt>Result</dt>
+            <dd>Champion, Programming (Java Console) category.</dd>
+            <dt>What I Learned</dt>
+            <dd>Working under pressure as part of a team, and writing Java logic that has to hold up live in front of judges.</dd>
+          </dl>
+        </details>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-body project-body-full">
+        <div class="project-head">
+          <span class="tag">Personal Project</span>
+        </div>
+        <h3>UX/UI Design Work</h3>
+        <p class="project-desc">A collection of wireframes and UI screens for mobile and web interfaces, designed from concept through to polished, ready-to-build screens.</p>
+        <div class="tech-row">
+          <span class="tech-tag">Canva</span>
+          <span class="tech-tag">Photoshop</span>
+        </div>
+        <details class="case-study">
+          <summary>Case study</summary>
+          <dl>
+            <dt>Problem</dt>
+            <dd>Turn early ideas into interfaces that are clean, intuitive, and clear enough for a developer to build from.</dd>
+            <dt>Solution</dt>
+            <dd>Wireframes and UI screens covering layout, hierarchy, and visual style for each concept.</dd>
+            <dt>My Role</dt>
+            <dd>Designer &mdash; from wireframe to final screen.</dd>
+            <dt>What I Learned</dt>
+            <dd>How design decisions affect how easy something is to actually use, and how to communicate a screen's intent clearly.</dd>
+          </dl>
+        </details>
+        <a class="card-link-cta" href="https://drive.google.com/drive/folders/12hbKd4gPz84km50Tt0CJEgp4JVaAm3Et?usp=sharing" target="_blank" rel="noopener">View Project <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-body project-body-full">
+        <div class="project-head">
+          <span class="tag">Personal Project</span>
+        </div>
+        <h3>3D Booth &amp; Concept Design</h3>
+        <p class="project-desc">Booth layouts and 3D concepts designed in SketchUp to visualize brand experiences before they're built.</p>
+        <div class="tech-row">
+          <span class="tech-tag">SketchUp</span>
+        </div>
+        <details class="case-study">
+          <summary>Case study</summary>
+          <dl>
+            <dt>Problem</dt>
+            <dd>Give a booth or space concept a visual form before committing to a physical build.</dd>
+            <dt>Solution</dt>
+            <dd>3D models and layouts built in SketchUp, mapping out structure, space, and branding elements.</dd>
+            <dt>My Role</dt>
+            <dd>Designer &mdash; modeled the concepts end to end.</dd>
+            <dt>What I Learned</dt>
+            <dd>Spatial planning and how to translate a flat idea into a 3D concept people can actually walk through, visually.</dd>
+          </dl>
+        </details>
+        <a class="card-link-cta" href="https://drive.google.com/drive/folders/1ewAXJXLnKH2S8ypwh6K1xM-r5nqCjSKs?usp=sharing" target="_blank" rel="noopener">View Project <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-body project-body-full">
+        <div class="project-head">
+          <span class="tag">Personal Project</span>
+        </div>
+        <h3>This Portfolio Website</h3>
+        <p class="project-desc">The site you're looking at right now &mdash; built from scratch and restructured around a Tech VA service positioning.</p>
+        <div class="tech-row">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">JavaScript</span>
+        </div>
+        <details class="case-study">
+          <summary>Case study</summary>
+          <dl>
+            <dt>Problem</dt>
+            <dd>Present my skills and services clearly to potential clients, not just as a school project list.</dd>
+            <dt>Solution</dt>
+            <dd>A responsive, dark-themed site with working contact forms, mobile navigation, and a service-focused structure.</dd>
+            <dt>My Role</dt>
+            <dd>Designer &amp; developer &mdash; planned, built, and refined the site with AI-assisted development.</dd>
+            <dt>What I Learned</dt>
+            <dd>Responsive layout techniques, DOM interactivity, and how to structure content around what a visitor actually needs to know.</dd>
+          </dl>
+        </details>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- HOW I WORK -->
+<section id="how-i-work">
+  <div class="eyebrow">Process</div>
+  <h2 class="section-title">How I Work</h2>
+  <div class="process-grid">
+    <div class="process-step">
+      <span class="step-num">01</span>
+      <h3>Understand</h3>
+      <p>Understand the task, requirements, and expected result before starting.</p>
+    </div>
+    <div class="process-step">
+      <span class="step-num">02</span>
+      <h3>Organize</h3>
+      <p>Identify the information, tools, and steps needed to get it done.</p>
+    </div>
+    <div class="process-step">
+      <span class="step-num">03</span>
+      <h3>Execute</h3>
+      <p>Complete the task carefully and efficiently.</p>
+    </div>
+    <div class="process-step">
+      <span class="step-num">04</span>
+      <h3>Review</h3>
+      <p>Test and review the work before delivery.</p>
+    </div>
+    <div class="process-step">
+      <span class="step-num">05</span>
+      <h3>Communicate</h3>
+      <p>Provide clear updates and deliver the completed work.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY WORK WITH ME -->
+<section id="why-me">
+  <div class="eyebrow">Why Work With Me</div>
+  <h2 class="section-title">What I bring to the table</h2>
+  <div class="why-grid">
+    <div class="why-card">
+      <h3>Detail-Oriented</h3>
+      <p>I pay attention to accuracy and small details.</p>
+    </div>
+    <div class="why-card">
+      <h3>Fast Learner</h3>
+      <p>I am comfortable learning new tools and workflows.</p>
+    </div>
+    <div class="why-card">
+      <h3>Tech-Minded</h3>
+      <p>I enjoy using technology to solve problems.</p>
+    </div>
+    <div class="why-card">
+      <h3>Reliable Communication</h3>
+      <p>I value clear communication, updates, and meeting deadlines.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievement">
+  <div class="eyebrow">Achievements &amp; Recognition</div>
+  <div class="achieve-card">
+    <img src="achievement.jpg" alt="2025 Java Programming Championship team photo" loading="lazy">
+    <div class="achieve-caption">
+      <h3>Champion &mdash; Programming (Java Console) &middot; "Saksi ni Java"</h3>
+      <span class="badge-year">2025</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="eyebrow">Contact</div>
+  <div class="contact-wrap">
+    <div class="contact-list">
+      <h2 class="section-title contact-heading">Have a Technical Task in Mind?</h2>
+      <p class="contact-sub">Let's connect and see how I can help with your next digital or technical task.</p>
+      <div class="contact-item">
+        <div class="contact-icon" aria-hidden="true">☎</div>
+        <div><div class="label">Phone</div><a class="value" href="tel:09319278457">0931 927 8457</a></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon" aria-hidden="true">✉</div>
+        <div><div class="label">Email</div><a class="value" href="mailto:eljay.lamosteva@gmail.com">lamzjayel@gmail.com</a></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon" aria-hidden="true">f</div>
+        <div><div class="label">Facebook</div><span class="value">Eljay Lamoste</span></div>
+      </div>
+    </div>
+    <div class="contact-cta">
+      <p>Ready to hand off a task?</p>
+      <button type="button" class="btn btn-green btn-big" id="openProjectModal">Let's Work Together</button>
+      <a class="btn btn-outline btn-big" href="https://mail.google.com/mail/?view=cm&fs=1&to=eljay.lamosteva@gmail.com" target="_blank" rel="noopener">Email Me</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT MODAL -->
+<div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+  <div class="modal-box">
+    <button type="button" class="modal-close" id="closeProjectModal" aria-label="Close">&times;</button>
+    <div class="eyebrow">Start A Project</div>
+    <h3 class="modal-title" id="projectModalTitle">Let's build something together</h3>
+    <p class="modal-sub">Give me a few details and it'll open a ready-to-send email with everything laid out &mdash; just hit send.</p>
+    <form id="projectForm">
+      <label class="field">
+        <span>Your name</span>
+        <input type="text" name="name" placeholder="Juan Dela Cruz" required>
+      </label>
+      <label class="field">
+        <span>Your email</span>
+        <input type="email" name="email" placeholder="juan@email.com" required>
+      </label>
+      <label class="field">
+        <span>Task type</span>
+        <select name="projectType" required>
+          <option value="" disabled selected>Select a task type</option>
+          <option>Web Support</option>
+          <option>Technical Support</option>
+          <option>Automation Support</option>
+          <option>Digital Support</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Budget range</span>
+        <select name="budget" required>
+          <option value="" disabled selected>Select a budget range</option>
+          <option>Under ₱10,000</option>
+          <option>₱10,000 – ₱25,000</option>
+          <option>₱25,000 – ₱50,000</option>
+          <option>₱50,000+</option>
+          <option>Not sure yet</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Timeline</span>
+        <select name="timeline" required>
+          <option value="" disabled selected>Select a timeline</option>
+          <option>ASAP</option>
+          <option>Within 2 weeks</option>
+          <option>Within a month</option>
+          <option>Flexible</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Task details</span>
+        <textarea name="message" rows="4" placeholder="Tell me more about what you need..." required></textarea>
+      </label>
+      <button type="submit" class="btn btn-green btn-big" style="width:100%;justify-content:center;">Open Email &amp; Send</button>
+      <p class="modal-fallback">This opens Gmail in a new tab. Using another provider? <a id="projectMailtoFallback" href="#">use your default mail app instead</a>.</p>
+    </form>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h2>Eljay S. Lamoste</h2>
+      <p class="tagline">Tech Virtual Assistant &mdash; web support, technical assistance, and digital workflows.</p>
+      <div class="footer-links">
+        <a href="mailto:eljay.lamosteva@gmail.com">Email</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="tel:09319278457">Phone</a>
+        <span aria-hidden="true">&middot;</span>
+        <span>Facebook: Jayel Sescon</span>
+      </div>
+      <div class="footer-btns">
+        <a href="#projects" class="btn btn-outline">See My Work</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=eljay.lamosteva@gmail.com" target="_blank" rel="noopener" class="btn btn-green">Contact Me</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Eljay S. Lamoste. All rights reserved.</span>
+    <span>Built with HTML, CSS &amp; JavaScript</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
